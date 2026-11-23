@@ -18,6 +18,7 @@ Use this wiki when you want to add SwiftState to an Xcode project and understand
 - [[SwiftUI Bindings]]
 - [[Time Travel Debugger]]
 - [[Middleware]]
+- [[Networking]]
 - [[FAQ]]
 
 ## Minimal Example
