@@ -30,12 +30,16 @@ dependencies: [
 ]
 ```
 
-Then add `SwiftState` (and optionally `SwiftStateNetwork` for HTTP networking) to your target dependencies:
+Then add `SwiftState` (and optionally `SwiftStateNetwork` for HTTP networking or `SwiftStateFoundationModels` for Apple Foundation Models) to your target dependencies:
 
 ```swift
 .target(
     name: "YourApp",
-    dependencies: ["SwiftState", "SwiftStateNetwork"]
+    dependencies: [
+        "SwiftState",
+        "SwiftStateNetwork",          // Optional: HTTP networking
+        "SwiftStateFoundationModels"  // Optional: Apple Foundation Models
+    ]
 )
 ```
 

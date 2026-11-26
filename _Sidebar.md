@@ -13,6 +13,7 @@
 - [[Async Effects]]
 - [[Middleware]]
 - [[Networking]]
+- [[Foundation Models]]
 - [[Time Travel Debugger]]
 
 ## Help
